@@ -1,25 +1,67 @@
-# 💫 About Me
-
-I am a developer focused on building modern web solutions and continuously expanding my technical knowledge. I work on personal projects and hands-on learning in full-stack development, prioritizing clean code and scalable architectures.
-
-I enjoy collaborating on open-source initiatives and challenges that encourage innovation and knowledge sharing. My goal is to grow technically while contributing to efficient and well-structured solutions.
-
-I explore new technologies and industry trends to improve performance and user experience, applying best practices that enhance the quality and maintainability of software.
-
-🐱 I have a cat named Loki, who keeps me company during study sessions and daily coding.
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/anna-julia-santos-94445b1a5) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:annajuliasantosdepaula1@gmail.com) 
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ajprm&theme=cobalt&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
+<h1 align="center">Hi, I'm Anna Julia 👋</h1>
+<p align="center"><b>Data & AI Intern @ Itaú Unibanco · Data Engineer in the making · Web & App Developer</b></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/anna-julia-santos-94445b1a5/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:annajuliasantosdepaula1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ajprm&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 💫 About me
+
+I turn raw data into reliable pipelines and AI solutions that people actually use.
+
+- 🏦 **Data & AI Intern at Itaú Unibanco**: data pipelines with PySpark on AWS, risk and customer-experience indicators, and AI agents that automate team workflows
+- 🛠️ Growing toward **Data Engineering**: ELT pipelines, data modeling and cloud architecture on AWS
+- 📱 I also build **web and mobile apps** end to end, from idea to deploy
+- 🐍 Taught Python to kids and teens as a volunteer at Instituto Unidos de Paraisópolis
+- 🎓 Information Systems @ Universidade Presbiteriana Mackenzie (2027)
+- 🐱 Usually coding with my cat Loki nearby
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Credit Card Fraud Detection**](https://github.com/ajprm/credit-card-fraud-detection) | ML on a highly imbalanced dataset (0.17% fraud): tuned XGBoost with 0.97 precision and 0.83 AUPRC | Python · scikit-learn · XGBoost |
+| [**Airbnb NYC Analysis**](https://github.com/ajprm/airbnb-data-analysis) | Data cleaning, K-Means market segmentation (4 segments) and price regression on 48k listings | Python · Pandas · scikit-learn |
+| [**Expense Dashboard**](https://github.com/ajprm/DespesasCatch) | Interactive BI dashboard with KPIs, charts, filters, CSV upload and export | Streamlit · Plotly · Pandas |
+| [**Movies API on AWS**](https://github.com/ajprm/aws-movies-api) | REST API with API Gateway, EC2 + Docker, private RDS and a Lambda report | Node.js · PostgreSQL · AWS |
+| [**Gamer Diary on AWS**](https://github.com/ajprm/gamer-diary-aws-docker) | Two Dockerized services on EC2 with an isolated backend behind a frontend proxy | Flask · Docker · AWS EC2 |
+| [**A Toca das Pythons**](https://github.com/ajprm/Convite_Interativo_A_Toca_das_pythons) · [live](https://ajprm.github.io/Convite_Interativo_A_Toca_das_pythons/) | Interactive RPG-style invitation for an NGO Python course, with voice-over and synced video | HTML · CSS · JavaScript |
+
+---
+
+### 🧰 Tech stack
+
+**Data & Cloud**
+<p>
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+</p>
+
+**AI**
+<p>
+  <img src="https://img.shields.io/badge/LLMs_&_AI_Agents-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Copilot_Studio-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
+</p>
+
+**Web, Apps & DevOps**
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
+---
+
+<p align="center"><i>Open to collaborating on data and AI projects. Feel free to reach out!</i></p>
